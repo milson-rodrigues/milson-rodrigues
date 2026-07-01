@@ -120,7 +120,6 @@ Atualmente busco aprofundar conhecimentos em:
 ## Contato
 
 - 💼 LinkedIn: www.linkedin.com/in/milson-rodrigues
-- 📧 Email: *(adicione seu email profissional)*
 - 🌎 Brasil
 
 ---
