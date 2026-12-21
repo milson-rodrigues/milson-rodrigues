@@ -1,127 +1,30 @@
-# Olá! Eu sou Milson Rodrigues 👋
+# Milson Rodrigues
 
-## Automation Engineer | AI Engineer | Full Stack Developer
+**Principal Engineer | AI Engineering | Software Architecture**
 
-Engenheiro de Automação apaixonado por tecnologia, Inteligência Artificial e desenvolvimento de software.
+Engenheiro de Automação atuando na interseção entre Inteligência Artificial, Engenharia de Software e Sistemas Industriais.
 
-Atuo na integração entre o mundo industrial e o desenvolvimento moderno, criando soluções que unem automação, dados, IA e aplicações escaláveis.
-
----
-
-## Atualmente
-
-- 🚀 Desenvolvendo o **SmartCart**, um aplicativo inteligente para listas de compras colaborativas.
-- 🤖 Estudando e aplicando Inteligência Artificial em projetos reais.
-- 🏭 Trabalhando com Automação Industrial, SCADA, OPC UA e Infraestrutura Industrial.
-- 📱 Desenvolvendo aplicações Mobile, Web e Backend.
+Desenvolvo plataformas inteligentes, produtos digitais e soluções de engenharia.
 
 ---
 
-## Tecnologias
+## Projetos em destaque
 
-### Automação Industrial
+### Harness Engineering ADE
+Plataforma de engenharia para desenvolvimento assistido por IA, orquestração de agentes e automação de workflows de desenvolvimento.
 
-- SCADA
-- OPC UA
-- OPC DA
-- Instrumentação Industrial
-- Redes Industriais
-- Supervisórios
-- PLC Integration
+### SmartCart
+Aplicativo inteligente de compras e gerenciamento de inventário doméstico, com listas compartilhadas e colaboração em tempo real.
 
-### Desenvolvimento
-
-- C#
-- TypeScript
-- JavaScript
-- SQL
-- XML
-- Python
-
-### Backend
-
-- NestJS
-- Node.js
-- Prisma ORM
-- PostgreSQL
-- SQL Server
-- JWT
-- REST APIs
-- WebSocket
-
-### Frontend
-
-- React Native
-- Expo
-- Next.js
-- React
-
-### DevOps
-
-- Docker
-- Linux
-- Git
-- GitHub
-
-### Inteligência Artificial
-
-- OpenAI
-- Claude
-- Prompt Engineering
-- LLMs
-- MCP
-- AI Agents
-- Automação com IA
+### OPC Client
+Solução de software para comunicação e integração com sistemas de automação industrial.
 
 ---
 
-## Projeto Principal
+## Foco em engenharia
 
-### 🛒 SmartCart
-
-Aplicativo de listas de compras inteligentes desenvolvido com foco em colaboração em tempo real.
-
-Principais recursos:
-
-- Compartilhamento de listas
-- Sincronização em tempo real
-- Login Google
-- Inventário doméstico
-- Controle de orçamento
-- Comparação entre supermercados
-- Offline First
-
-Stack:
-
-- React Native
-- Expo
-- TypeScript
-- Next.js
-- NestJS
-- Prisma
-- PostgreSQL
-- Docker
+AI Engineering · Software Architecture · Agentic Systems · Industrial Automation · Distributed Systems
 
 ---
 
-## Objetivos
-
-Atualmente busco aprofundar conhecimentos em:
-
-- Inteligência Artificial
-- Arquitetura de Software
-- Sistemas Distribuídos
-- Cloud
-- Engenharia de Software
-- Automação Industrial 4.0
-
----
-
-## Contato
-
-- 💼 LinkedIn: www.linkedin.com/in/milson-rodrigues
-- 🌎 Brasil
-
----
-
-> "Construindo soluções que conectam Automação Industrial, Inteligência Artificial e Desenvolvimento de Software."
+**Brasil** · Engenharia · Tecnologia · Inovação
