@@ -92,7 +92,7 @@ flowchart LR
     classDef sw fill:#211B45,stroke:#9B8AFB,color:#F3F0FF
     classDef ind fill:#103B35,stroke:#43D6B7,color:#E8FFFA
     classDef prod fill:#3B2A19,stroke:#F5B45C,color:#FFF4E4
-    class K,H ai
+    class K ai
     class H sw
     class OPC ind
     class SC prod
